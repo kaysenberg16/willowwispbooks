@@ -14,6 +14,7 @@ export const events: WWEvent[] = [
   {
     name: "PNW Witches' Market Yule Celebration 2026",
     place: "Lynnwood, WA",
+    address: "Lynnwood Event Center, 3711 196th St SW, Lynnwood, WA 98036",
     time: "12:00 – 5:00 PM both days",
     dates: ["2026-12-19", "2026-12-20"],
   },
